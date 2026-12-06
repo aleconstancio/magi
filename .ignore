@@ -1,0 +1,5 @@
+# Shield historical/internal sediment from default agent search.
+docs/archive/
+docs/internal/
+.scratch/
+.context/

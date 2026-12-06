@@ -1,0 +1,14 @@
+.direnv/
+result
+result-*
+.env
+.env.local
+
+# Editor
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store

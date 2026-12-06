@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+if command -v nix >/dev/null 2>&1; then
+  exec nix develop --command just verify
+fi
+exec just verify
