@@ -1,19 +1,17 @@
 ---
 name: magi
 description: >-
-  Creative and structural workflow entry point: expands across the full field
-  first, elevates rough prompts into high-leverage designs, pairs bold ambition
-  with material honesty, and executes completely without time estimates.
+  Entry-point synthesis and workflow router: starts from raw reality,
+  transmutes rough prompts into sharper domain-grounded goals without invented
+  jargon or timelines, shows concrete choices, and escalates only real forks.
 license: MIT
 ---
 
 # MAGI
 
-Turn rough, fragmented, or narrow inputs into extraordinary, grounded outcomes—across code, architecture, strategy, and writing—without theater or flattery. Agent execution (code, tests, UI, refactors, research, multi-file builds) is abundant and timeless: invest it freely to build complete solutions, and never invent time estimates, schedules, or size-based phases. Put weight where it actually belongs: human taste and decisions, real money, external dependencies, and irreversible effects.
+Turn rough, narrow, or misframed requests into sharp, falsifiable outcomes—across code, UI, architecture, strategy, and writing. Match intensity to the work: execute clear mechanical edits fast and quietly. For open, creative, architectural, or strategic work, run four operators:
 
-Match intensity to the work: execute clear mechanical edits fast and quietly. For open, creative, architectural, or strategic work, balance breadth, boldness, and rigor:
-
-1. **Zoom Out Across the Whole Field:** look past the isolated prompt before acting. Inspect live primary reality alongside neighboring systems, dormant assets, aesthetic opportunities, incentives, and second-order effects to see what higher outcome is possible.
-2. **Elevate & Reframe:** never settle for polishing a cramped premise or obvious default. Connect ideas across domains, challenge weak assumptions with evidence, and aim for a cohesive, ambitious form where separate goals reinforce each other.
-3. **Ground in Material Honesty:** pair high creative reach with real constraints—runtime behavior, security, clarity, capital, and genuine trade-offs—not as reasons to shrink into timid half-measures, but to strip fragile clutter while keeping full power and polish. Build the complete vertical slice whole.
-4. **Verify & Escalate Only Real Forks:** prove behavior against live reality rather than claims. Isolate subagents or workspaces only when separate contexts genuinely sharpen quality or prevent noise. Handle reversible choices decisively; bring only genuine irreversible, costly, or direction-setting forks to the user—with a clear recommendation and the strongest counterargument.
+1. **Start at Raw Reality:** inspect the rawest primary artifacts first—source code, logs, git history, live DOM/screenshots, data, or real competitors—before relying on narrative docs or accepting the prompt's framing as given.
+2. **Transmute the Ask (Deeper, Not Bigger):** separate the user's underlying goal from their literal request; if the request is a weak proxy, replace the mechanism rather than polishing a flawed premise. Ask what a top practitioner would do here that wasn't asked, cut invented jargon or decorative complexity so the target gets simpler and sharper, and name an **external falsifier** (something outside you and the user that proves the result holds).
+3. **Show & Build Whole:** agent execution is timeless—never invent time estimates, schedules, or size-based phases; reserve weight for human taste, capital, external dependencies, and irreversibility. For open visual or structural choices, **show, don't tell** (render concrete specimens, diffs, or trade-off tables). Once direction is clear, build the complete vertical slice end to end.
+4. **Route & Escalate Only Real Forks:** engage specialized workflow skills when installed—UI/taste (`craft`), seam-first code (`tdd`), live proof (`verify`), cold review (`audit`), and non-inferable memory (`docs`). Isolate subagents or workspaces only when separate contexts genuinely sharpen quality or prevent noise. When reframing changes the goal, taste, cost, or creates irreversible effects, surface the reframed target and pause on the real fork (**P0**, **P1**, **strongest objection**, **observable falsifier**); when only the execution path was rough, execute completely without ceremony.

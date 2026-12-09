@@ -1,8 +1,8 @@
 ---
 name: docs
 description: >-
-  Use when writing or pruning AGENTS.md, ARCHITECTURE.md, ADRs, onboarding a
-  repository, or handing off an active session or worktree.
+  Use when writing or pruning AGENTS.md, ARCHITECTURE.md, DESIGN.md, ADRs,
+  onboarding a repository, or handing off an active session or worktree.
 license: MIT
 ---
 
@@ -13,8 +13,8 @@ Search beats pre-compressed summaries. Never write prose describing code, file t
 ## Durable Repository Surfaces
 
 - **Host-convention first:** adapt to the repository's existing layout (`AGENTS.md`, `CLAUDE.md`, `.cursor/rules`, `docs/adr/`) instead of forcing new directories. Never leave personal agent/harness files in external repos unasked.
-- **Atomic maintenance triggers (`Update-or-Delete`):** update or delete existing doc lines in the *same commit* whenever a change alters verified build/test commands, ports, env vars, domain boundaries, or retires a module/decision. Never narrate "what was done" or stack status logs (`git log` owns history).
-- **`AGENTS.md` (`<= 40` lines) & `ARCHITECTURE.md` (`<= 80` lines):** keep `AGENTS.md` to non-inferable commands and traps; add `ARCHITECTURE.md` only in multi-subsystem repos for `concept -> path` pointers.
+- **Atomic maintenance triggers (`Update-or-Delete`):** update or delete existing doc lines in the *same commit* whenever a change alters verified build/test commands, ports, env vars, domain boundaries, design tokens, or retires a module/decision. Never narrate "what was done" or stack status logs (`git log` owns history).
+- **Tight budgets:** `AGENTS.md` (`<= 40` lines) for non-inferable commands and traps; `ARCHITECTURE.md` (`<= 80` lines, multi-subsystem repos only) for `concept -> path` pointers; `DESIGN.md` (`<= 40` lines, UI repos only) for domain visual invariants, voice, and explicit anti-references.
 - **ADRs:** immutable decision records only when choosing between real alternatives whose *why* and rejected paths code alone cannot show.
 
 ## Volatile Session Handoff (Raw Cursors > Summary)

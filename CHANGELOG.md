@@ -2,6 +2,19 @@
 
 All notable changes to `magi` are documented here ([Keep a Changelog](https://keepachangelog.com/en/1.1.0/) / [SemVer](https://semver.org/)).
 
+## [Unreleased]
+
+### Added
+
+- **`craft` skill (`skills/craft/SKILL.md` + `references/ui-smells.md`):** domain-grounded UI taste and visual engineering discipline — anchors to `DESIGN.md`, enforces plain information architecture, *show don't tell* rendered specimens, *The Motivated Move* against 1st- and 2nd-order AI UI smells, and cold visual screenshot critique.
+- **`examples/design-dna.md`:** optional `<= 40`-line `DESIGN.md` template for project-level visual invariants and anti-references without hardcoding personal aesthetics into the shared skillset.
+
+### Changed
+
+- **`magi`:** refactored from abstract framing prose into four falsifiable operators (*Start at Raw Reality*, *Deeper, Not Bigger* with external falsifiers, *Show & Build Whole*, *Route & Escalate Only Real Forks*) with explicit optional routing across the suite.
+- **`audit`, `verify`, `docs`, `tdd`:** extended `audit` and `verify` to cover rendered UI/copy regressions, screenshots, themes, assets/favicons, and console/network cleanliness; added `DESIGN.md` support to `docs`; clarified bugfix red-repro discipline in `tdd`.
+- **`scripts/skills-check.sh`:** now enforces `license: MIT`, unique descriptions, `references/*.md <= 100` lines, and the ban on shell wrappers/executables inside `skills/`, with independent per-fixture `--self-test` assertions.
+
 ## [1.0.0] — 2026-12-06
 
 ### Added
