@@ -23,6 +23,7 @@
             packages = with pkgs; [
               just
               nixfmt
+              python3
               statix
             ];
           };
