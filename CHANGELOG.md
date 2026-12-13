@@ -11,7 +11,7 @@ All notable changes to `magi` are documented here ([Keep a Changelog](https://ke
 
 ### Changed
 
-- **`magi`:** refactored from abstract framing prose into four falsifiable operators (*Start at Raw Reality*, *Deeper, Not Bigger* with external falsifiers, *Show & Build Whole*, *Route & Escalate Only Real Forks*) with explicit optional routing across the suite.
+- **`magi`:** refactored into four falsifiable operators pairing **maximal ambition in leverage** with **ruthless simplicity in form** (*Start at Raw Reality & Sibling Assets*, *Transmute & Elevate the Ask* surfacing upgraded goals + external falsifiers, *Hold Dialogue vs. Build Whole* preventing premature edits during open exploration, and *Route Explicitly & Escalate Real Forks* requiring `SKILL.md` reads before entering specialized phases).
 - **`audit`, `verify`, `docs`, `tdd`:** extended `audit` and `verify` to cover rendered UI/copy regressions, screenshots, themes, assets/favicons, and console/network cleanliness; added `DESIGN.md` support to `docs`; clarified bugfix red-repro discipline in `tdd`.
 - **`scripts/skills-check.sh`:** now enforces `license: MIT`, unique descriptions, `references/*.md <= 100` lines, and the ban on shell wrappers/executables inside `skills/`, with independent per-fixture `--self-test` assertions.
 
