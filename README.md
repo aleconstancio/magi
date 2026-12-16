@@ -48,8 +48,8 @@ Point any [`agentskills.io`](https://agentskills.io)-compatible harness at `skil
 
 | Skill | Role in cycle | What it enforces |
 |---|---|---|
-| [`magi`](skills/magi/SKILL.md) | Synthesis & routing | Raw reality + sibling assets, altitude & inversion (*half parts, twice leverage*), Elegance Ladder, explicit `Real Goal + External Falsifier`, hands-off dialogue lock, suite routing |
-| [`build`](skills/build/SKILL.md) | Engineering construction | Elegance Ladder (dissolve -> reuse -> stdlib/platform -> unify -> minimal code), illegal states unrepresentable, fail closed at trust boundaries, public-seam tests, zero test theater |
+| [`magi`](skills/magi/SKILL.md) | Synthesis & routing | Raw reality + sibling assets, altitude & inversion (*half parts, twice leverage*), explicit `Real Goal + External Falsifier`, hands-off dialogue lock, suite routing |
+| [`build`](skills/build/SKILL.md) | Engineering construction | Exclusive Elegance Ladder, blast-radius check, deterministic core / thin shell, illegal states unrepresentable, fail-closed retries/idempotency, public-seam tests, zero test theater |
 | [`craft`](skills/craft/SKILL.md) | UI taste & product craft | Domain/`DESIGN.md` anchor, plain information architecture, rendered specimens (*show don't tell*), *The Motivated Move* + [anti-slop reference](skills/craft/references/ui-smells.md), mandatory visual render inspection |
 | [`prose`](skills/prose/SKILL.md) | Human writing & copy | Kitchen-table clarity, connected prose over bullet crutches, proof over pitch, zero AI tells (em-dashes, filler transitions), zero repetition |
 | [`verify`](skills/verify/SKILL.md) | Proof & debug | Live runtime inspection before editing, tight red repros, 3-strike structural cap, fresh post-edit verification (including rendered browser screenshots, themes, assets, and zero console/network errors) |

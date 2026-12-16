@@ -6,7 +6,7 @@ All notable changes to `magi` are documented here ([Keep a Changelog](https://ke
 
 ### Added
 
-- **`build` skill (`skills/build/SKILL.md`):** evolves `tdd` into a full agentic engineering discipline with an ordered **Elegance Ladder** (*dissolve -> reuse -> stdlib/platform -> unify -> minimal code*), illegal states unrepresentable, fail-closed trust boundaries, deletion-tested depth, and falsifiable public-seam tests with zero test theater.
+- **`build` skill (`skills/build/SKILL.md`):** evolves `tdd` into the official 2027 agentic coding discipline — exclusive **Elegance Ladder** (*dissolve -> reuse -> stdlib/platform -> unify -> minimal code*), blast-radius caller checks, deterministic core / thin I/O shell, illegal states unrepresentable, fail-closed trust boundaries & idempotent retries, deletion-tested depth, and falsifiable public-seam tests closed via `verify`.
 - **`craft` skill (`skills/craft/SKILL.md` + `references/ui-smells.md`):** domain-grounded UI taste and visual engineering discipline — anchors to `DESIGN.md`, enforces plain information architecture, *show don't tell* rendered specimens, *The Motivated Move* against 1st- and 2nd-order AI UI smells, and mandatory visual render inspection.
 - **`prose` skill (`skills/prose/SKILL.md`):** dedicated human writing and editorial clarity discipline for essays, emails, one-pagers, pitches, and copy — kitchen-table clarity, connected prose over bullet crutches, proof over pitch, zero AI tells, and zero repetition.
 - **`examples/design-dna.md`:** optional `<= 40`-line `DESIGN.md` template for project-level visual invariants and anti-references without hardcoding personal aesthetics into the shared skillset.
