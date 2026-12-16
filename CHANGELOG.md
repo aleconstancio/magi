@@ -11,8 +11,8 @@ All notable changes to `magi` are documented here ([Keep a Changelog](https://ke
 
 ### Changed
 
-- **`magi`:** refactored into four falsifiable operators pairing **maximal ambition in leverage** with **ruthless simplicity in form** (*Start at Raw Reality & Sibling Assets*, *Transmute & Elevate the Ask* surfacing upgraded goals + external falsifiers, *Hold Dialogue vs. Build Whole* preventing premature edits during open exploration, and *Route Explicitly & Escalate Real Forks* requiring `SKILL.md` reads before entering specialized phases).
-- **`audit`, `verify`, `docs`, `tdd`:** extended `audit` and `verify` to cover rendered UI/copy regressions, screenshots, themes, assets/favicons, and console/network cleanliness; added `DESIGN.md` support to `docs`; clarified bugfix red-repro discipline in `tdd`.
+- **`magi`:** refactored into atomic, binary rules across `Loop`, `Output Contract`, `Hard Bans`, and `Suite Routing` — pairing maximal ambition in leverage with ruthless simplicity in form, explicit `Real Goal + External Falsifier` framing on open tasks, altitude-first reasoning, hands-off dialogue lock, ban on effort-based deferrals, and explicit `SKILL.md` routing.
+- **`audit`, `craft`, `verify`, `docs`, `tdd`:** made `audit` read-only by default (report findings before editing) and extended it to rendered UI/copy regressions; made `ui-smells.md` reading, visual render inspection, and banning corporate acronyms mandatory in `craft`; strengthened `verify` browser checks; added `DESIGN.md` support to `docs`; clarified bugfix red-repro discipline in `tdd`.
 - **`scripts/skills-check.sh`:** now enforces `license: MIT`, unique descriptions, `references/*.md <= 100` lines, and the ban on shell wrappers/executables inside `skills/`, with independent per-fixture `--self-test` assertions.
 
 ## [1.0.0] — 2026-12-06

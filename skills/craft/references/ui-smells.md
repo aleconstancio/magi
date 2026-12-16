@@ -24,5 +24,5 @@ Every visual or copy choice must pass **The Motivated Move**: does it orient the
 ## Surface Checklist Before Shipping
 
 - **Identity & chrome:** favicon renders cleanly on light and dark browser tabs (no unintended white box); OG/meta and page titles match.
-- **Continuity:** cross-page rhythm, spacing scale, type hierarchy, and interactive states feel like one coherent instrument—not disconnected templates.
+- **Continuity:** cross-page rhythm, spacing scale, type hierarchy, and interactive states feel like one coherent instrument, not disconnected templates.
 - **States:** real `empty`, `loading`, `error`, `:focus-visible`, hover, and `prefers-reduced-motion` states verified visually.

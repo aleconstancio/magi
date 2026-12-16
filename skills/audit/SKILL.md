@@ -8,7 +8,9 @@ license: MIT
 
 # Cold Audit
 
-Perform adversarial review over the actual diff (`git diff <merge-base>...HEAD`), target contract, and fresh verification output—ideally in an isolated context blind to author intent. For spec or architecture reviews without a diff, audit against live system constraints and primary evidence.
+Perform adversarial review over the actual diff (`git diff <merge-base>...HEAD`), target contract, and fresh verification output, ideally in an isolated context blind to author intent. For spec or architecture reviews without a diff, audit against live system constraints and primary evidence.
+
+**Read-only by default:** report findings and verdict first; never edit files during an audit unless the user explicitly asks to apply fixes.
 
 ## Independent Axes
 
@@ -17,8 +19,8 @@ Perform adversarial review over the actual diff (`git diff <merge-base>...HEAD`)
    - Auth, tenancy isolation, and secret/credential exposure.
    - Irreversible host, schema, or data-loss operations.
    - Test theater (mocks of target behavior, skipped failures, tautological assertions) and stale verification runs.
-   - Rendered UI & copy regressions when interfaces change: unmotivated flourishes, context leakage or invented jargon, broken contrast/clipping, missing dark/light or mobile fit, and broken assets/favicons.
-   - Unbounded deferrals, partial implementations, invented agent timelines/time estimates, or size-based sprint shortcuts (`Phase 2`, `for now`, temporary shims) when the complete fix fits the run without an external blocker; allow `shortcut: <ceiling>, <trigger>` only for genuine external blocks.
+   - Rendered UI & copy regressions when interfaces change: unmotivated flourishes, context leakage, invented jargon or corporate acronyms, broken contrast/clipping, missing dark/light or mobile fit, and broken assets/favicons.
+   - Unbounded deferrals, partial implementations, invented agent timelines/time estimates, or effort-based shortcuts (`Phase 2`, `for now`, temporary shims) when the complete fix fits the run without an external blocker; allow `shortcut: <ceiling>, <trigger>` only for genuine external blocks.
    - Deletable shallow abstractions or duplicated logic (`lean: -N lines`).
 
 ## Verdict Rule
