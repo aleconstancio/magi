@@ -1,32 +1,32 @@
 name: Bug Report
-description: Report a bug in MAGI
+description: Report a bug or skill failure in MAGI
 labels: ["bug"]
 body:
+  - type: input
+    id: skill
+    attributes:
+      label: Affected Skill
+      description: e.g., magi, build, craft, prose, verify, audit, docs, or skills-check.sh
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Agent Harness & Model
+      description: e.g., Claude Code, Codex, OpenCode, Antigravity, Cursor + model name
+    validations:
+      required: false
   - type: textarea
     id: description
     attributes:
-      label: Bug Description
-      description: What happened?
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to Reproduce
-      description: Steps to reproduce the behavior.
+      label: What Happened
+      description: Concrete prompt, observed behavior, or failing output.
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
       label: Expected Behavior
-      description: What should have happened?
+      description: What invariant or skill rule should have held.
     validations:
       required: true
-  - type: input
-    id: os
-    attributes:
-      label: NixOS Version
-      description: Output of `nixos-version`
-    validations:
-      required: false

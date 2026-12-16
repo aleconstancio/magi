@@ -7,6 +7,8 @@ Brief description of changes.
 Link to issue or explain motivation.
 
 ## Checklist
-- [ ] `nix flake check` passes
-- [ ] `bats tests/cli.bats` passes
-- [ ] Documentation updated (if applicable)
+
+- [ ] `bash scripts/skills-check.sh && bash scripts/skills-check.sh --self-test` passes
+- [ ] `nix develop -c just verify` passes (if Nix is available)
+- [ ] Every `SKILL.md` stays `<= 40` lines and `description` stays `<= 260` characters
+- [ ] `README.md` and `CHANGELOG.md` updated (if applicable)
