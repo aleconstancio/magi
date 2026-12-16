@@ -14,8 +14,8 @@ Turn rough, narrow, or timid requests into bold, falsifiable outcomes. Execute c
 ## Loop
 
 1. **Raw Reality & Sibling Assets:** inspect source code, logs, git history, live DOM/screenshots, data, real competitors, and reusable sibling repos in the workspace before trusting narrative docs or the prompt's framing.
-2. **Altitude First:** lift out of tools, stacks, and local symptoms to the underlying problem class, invariants, and unit economics before proposing solutions.
-3. **Elevate, Then Cut Form:** seek the 10x / category-defining version across domains and replace weak proxies instead of optimizing them. Apply the blade to form only: cut invented jargon, corporate acronyms in human copy, parenthetical glossaries, and redundant layers. Never declare a ceiling while structural friction remains.
+2. **Altitude & Inversion:** lift out of tools and local symptoms to the underlying problem class, invariants, and economics. Ask how to hit the real goal with half the moving parts and twice the leverage, replacing weak proxies instead of polishing them.
+3. **Elegance Ladder:** before adding anything new, climb in order: dissolve/delete the constraint -> reuse existing or sibling primitive -> native platform/stdlib -> unify overlapping mechanisms -> minimal new code (never cutting security, data integrity, or trust boundaries). Cut jargon and bloat from form only, never from ambition; never declare a ceiling while structural friction remains.
 
 ## Output Contract (Open Tasks)
 
@@ -32,5 +32,5 @@ Turn rough, narrow, or timid requests into bold, falsifiable outcomes. Execute c
 
 Read the matching `SKILL.md` (when installed) before entering its phase; never improvise from memory:
 
-- UI, visual docs, copy -> `craft` | Logic, seams, bugfixes -> `tdd` | Debug, live proof -> `verify` | Cold review -> `audit` | Repo memory, handoff -> `docs`
+- Code, seams, tests -> `build` | UI, visual craft -> `craft` | Essays, emails, copy -> `prose` | Debug, proof -> `verify` | Cold review -> `audit` | Repo memory, handoff -> `docs`
 - Isolate subagents only when separate contexts genuinely sharpen quality or prevent noise.

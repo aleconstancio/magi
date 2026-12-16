@@ -6,14 +6,20 @@ All notable changes to `magi` are documented here ([Keep a Changelog](https://ke
 
 ### Added
 
-- **`craft` skill (`skills/craft/SKILL.md` + `references/ui-smells.md`):** domain-grounded UI taste and visual engineering discipline — anchors to `DESIGN.md`, enforces plain information architecture, *show don't tell* rendered specimens, *The Motivated Move* against 1st- and 2nd-order AI UI smells, and cold visual screenshot critique.
+- **`build` skill (`skills/build/SKILL.md`):** evolves `tdd` into a full agentic engineering discipline with an ordered **Elegance Ladder** (*dissolve -> reuse -> stdlib/platform -> unify -> minimal code*), illegal states unrepresentable, fail-closed trust boundaries, deletion-tested depth, and falsifiable public-seam tests with zero test theater.
+- **`craft` skill (`skills/craft/SKILL.md` + `references/ui-smells.md`):** domain-grounded UI taste and visual engineering discipline — anchors to `DESIGN.md`, enforces plain information architecture, *show don't tell* rendered specimens, *The Motivated Move* against 1st- and 2nd-order AI UI smells, and mandatory visual render inspection.
+- **`prose` skill (`skills/prose/SKILL.md`):** dedicated human writing and editorial clarity discipline for essays, emails, one-pagers, pitches, and copy — kitchen-table clarity, connected prose over bullet crutches, proof over pitch, zero AI tells, and zero repetition.
 - **`examples/design-dna.md`:** optional `<= 40`-line `DESIGN.md` template for project-level visual invariants and anti-references without hardcoding personal aesthetics into the shared skillset.
 
 ### Changed
 
-- **`magi`:** refactored into atomic, binary rules across `Loop`, `Output Contract`, `Hard Bans`, and `Suite Routing` — pairing maximal ambition in leverage with ruthless simplicity in form, explicit `Real Goal + External Falsifier` framing on open tasks, altitude-first reasoning, hands-off dialogue lock, ban on effort-based deferrals, and explicit `SKILL.md` routing.
-- **`audit`, `craft`, `verify`, `docs`, `tdd`:** made `audit` read-only by default (report findings before editing) and extended it to rendered UI/copy regressions; made `ui-smells.md` reading, visual render inspection, and banning corporate acronyms mandatory in `craft`; strengthened `verify` browser checks; added `DESIGN.md` support to `docs`; clarified bugfix red-repro discipline in `tdd`.
+- **`magi`:** refactored into atomic, binary rules across `Loop`, `Output Contract`, `Hard Bans`, and `Suite Routing` — pairing maximal ambition in leverage with ruthless simplicity in form, altitude & inversion (*half the moving parts, twice the leverage*), ordered Elegance Ladder, explicit `Real Goal + External Falsifier` framing on open tasks, hands-off dialogue lock, ban on effort-based deferrals, and explicit `SKILL.md` routing across the 7-skill suite.
+- **`audit`, `verify`, `docs`:** made `audit` read-only by default (report findings before editing) and extended it to rendered UI/copy regressions; strengthened `verify` browser/asset checks; added `DESIGN.md` support to `docs`.
 - **`scripts/skills-check.sh`:** now enforces `license: MIT`, unique descriptions, `references/*.md <= 100` lines, and the ban on shell wrappers/executables inside `skills/`, with independent per-fixture `--self-test` assertions.
+
+### Removed
+
+- **`tdd` skill (`skills/tdd/SKILL.md`):** superseded by `skills/build/SKILL.md`.
 
 ## [1.0.0] — 2026-12-06
 

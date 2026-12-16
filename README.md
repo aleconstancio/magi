@@ -4,17 +4,19 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![Spec: agentskills.io](https://img.shields.io/badge/Spec-agentskills.io-black)](https://agentskills.io)
 
-**Bitter-lesson cognitive skills for frontier AI agents — raw-reality synthesis paired with visual craft and engineering rigor.**
+**Bitter-lesson cognitive skills for frontier AI agents — bidirectional elegance paired with engineering, visual craft, and human prose rigor.**
 
-Most skill packs swing between two failure modes: bloated checklists built for weak models, or defensive rulebooks that shrink ambition into timid half-measures and human sprint schedules. Grounded in the [*Bitter Lesson for Agent Memory*](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) and *SkillsBench* context-engineering principles, `magi` separates **entry-point synthesis** (`magi`) from **taste & engineering execution** (`craft`, `tdd`, `verify`, `audit`, `docs`).
+Most skill packs swing between two failure modes: bloated checklists built for weak models, or defensive rulebooks that shrink ambition into timid half-measures and human sprint schedules. Grounded in the [*Bitter Lesson for Agent Memory*](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) and *SkillsBench* context-engineering principles, `magi` separates **entry-point synthesis** (`magi`) from **six orthogonal execution modes** (`build`, `craft`, `prose`, `verify`, `audit`, `docs`).
 
 ```mermaid
 flowchart LR
-    M["magi<br/>Raw reality · Deeper · Route"] --> C["craft<br/>Domain thesis · Show · Anti-slop"]
-    M --> T["tdd<br/>Public seams · Real collaborators"]
-    C --> V["verify<br/>Live state · Visual proof · Fresh gate"]
-    T --> V
-    V --> A["audit<br/>Cold diff & UI · P0/P1 blockers"]
+    M["magi<br/>Raw reality · Inversion · Elegance"] --> B["build<br/>Elegance ladder · Invariants · Seams"]
+    M --> C["craft<br/>Domain thesis · Show · Anti-slop"]
+    M --> P["prose<br/>Human voice · Proof · Clarity"]
+    B --> V["verify<br/>Live state · Visual proof · Fresh gate"]
+    C --> V
+    P --> A["audit<br/>Cold read-only review · P0/P1"]
+    V --> A
     A --> D["docs<br/>Raw cursors · Non-inferable truth"]
 ```
 
@@ -22,11 +24,11 @@ flowchart LR
 
 | Conventional Skill Packs | `magi` |
 |---|---|
-| Abstract cheerleading or premature scope trimming | **Raw reality first, deeper not bigger**, with an external falsifier |
+| Abstract cheerleading or premature scope trimming | **Altitude & inversion first**, paired with an **Elegance Ladder** (more leverage, fewer moving parts) |
 | Generic AI UI slop or hardcoded personal aesthetics | **Domain-anchored `craft`**, *show don't tell*, anti-slop (1st & 2nd order), optional per-repo `DESIGN.md` |
-| Invents human schedules (`2–3h`, `Week 2`, `Phase 2`) for code | **Timeless execution:** only human taste, capital & irreversibility carry weight |
+| Robotic AI writing (bullet crutches, em-dash tics, corporate jargon) | Dedicated **`prose`** skill for natural, plain-spoken human writing |
+| Invents human schedules (`2–3h`, `Week 2`, `Phase 2`) for code | **Timeless execution:** code volume is never a cost; only human taste, capital & irreversibility carry weight |
 | Multi-page instructions that dilute model attention | **CI-enforced `<= 40` lines** per `SKILL.md` (`<= 260`-char triggers, `<= 100`-line references) |
-| Summarized handoffs and framework lock-in | **Search over pre-compression**, stack-agnostic (`agentskills.io`) |
 
 ## Install
 
@@ -46,11 +48,12 @@ Point any [`agentskills.io`](https://agentskills.io)-compatible harness at `skil
 
 | Skill | Role in cycle | What it enforces |
 |---|---|---|
-| [`magi`](skills/magi/SKILL.md) | Synthesis & routing | Starts at raw primary reality, deepens rough prompts without invented jargon, names an external falsifier, shows before telling, routes the suite, escalates only real forks |
-| [`craft`](skills/craft/SKILL.md) | UI taste & product craft | Anchors visual thesis in domain/`DESIGN.md`, plain information architecture, rendered specimens (*show don't tell*), *The Motivated Move* + [anti-slop reference](skills/craft/references/ui-smells.md), cold screenshot critique |
-| [`tdd`](skills/tdd/SKILL.md) | Construction | Public seams first, failing repro before bugfixes, deletion-tested depth, two real adapters before abstracting, zero test theater |
+| [`magi`](skills/magi/SKILL.md) | Synthesis & routing | Raw reality + sibling assets, altitude & inversion (*half parts, twice leverage*), Elegance Ladder, explicit `Real Goal + External Falsifier`, hands-off dialogue lock, suite routing |
+| [`build`](skills/build/SKILL.md) | Engineering construction | Elegance Ladder (dissolve -> reuse -> stdlib/platform -> unify -> minimal code), illegal states unrepresentable, fail closed at trust boundaries, public-seam tests, zero test theater |
+| [`craft`](skills/craft/SKILL.md) | UI taste & product craft | Domain/`DESIGN.md` anchor, plain information architecture, rendered specimens (*show don't tell*), *The Motivated Move* + [anti-slop reference](skills/craft/references/ui-smells.md), mandatory visual render inspection |
+| [`prose`](skills/prose/SKILL.md) | Human writing & copy | Kitchen-table clarity, connected prose over bullet crutches, proof over pitch, zero AI tells (em-dashes, filler transitions), zero repetition |
 | [`verify`](skills/verify/SKILL.md) | Proof & debug | Live runtime inspection before editing, tight red repros, 3-strike structural cap, fresh post-edit verification (including rendered browser screenshots, themes, assets, and zero console/network errors) |
-| [`audit`](skills/audit/SKILL.md) | Adversarial review | Cold diff & rendered-UI audit across spec completeness, concrete failure scenarios (security, irreversibility, UI/copy regressions, test theater, invented timelines), and deletable complexity |
+| [`audit`](skills/audit/SKILL.md) | Adversarial review | Read-only cold diff & rendered-UI audit across spec completeness, concrete failure scenarios (security, irreversibility, UI/copy regressions, test theater, effort-based deferrals), and deletable complexity |
 | [`docs`](skills/docs/SKILL.md) | Memory & handoff | Minimal non-inferable repo docs (`AGENTS.md`, `ARCHITECTURE.md`, `DESIGN.md`, ADRs) and zero-summary volatile handoffs (raw cursors + negative ledger) |
 
 ## Design Invariants (CI-Enforced)
@@ -61,7 +64,7 @@ Point any [`agentskills.io`](https://agentskills.io)-compatible harness at `skil
 
 ## Ecosystem Pairing
 
-- **`magi`** governs *how* agents reason, design, build, and verify work cleanly.
+- **`magi`** governs *how* agents reason, design, build, write, and verify work cleanly.
 - **[`probat`](https://github.com/aleconstancio/probat)** *(Open-Source · MIT)* governs *trust and compliance* when agents act in regulated systems (anti-TOCTOU human approvals, LGPD PII crypto-shredding, offline Ed25519/JCS audit bundles, PostgreSQL `FORCE RLS`, and MCP).
 
 ## Verify Locally
